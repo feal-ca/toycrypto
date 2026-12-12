@@ -1,0 +1,8 @@
+{
+  "single_core_ops_per_sec": 315742.7092071839,
+  "all_cpus": 16,
+  "all_cpus_ops_per_sec": 2602807.899180543,
+  "per_process_min": 111588.88304865573,
+  "per_process_max": 314185.11051802395,
+  "seconds_each": 20.0
+}

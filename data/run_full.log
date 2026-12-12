@@ -1,0 +1,5 @@
+x86_64 16 cores, 14 workers
+wrote data/e1_factoring.csv (232 rows)
+wrote data/e2_ecdlp.csv (128 rows)
+wrote data/e3_lwe.csv (9 rows)
+done in 587s; failed runs: 0

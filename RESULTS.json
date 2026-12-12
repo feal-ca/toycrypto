@@ -1,0 +1,137 @@
+{
+  "factoring": {
+    "trial": {
+      "log2_sec_intercept": -23.17901631129158,
+      "slope_log2_sec_per_bit": 0.4905342805896068,
+      "fit_from_bits": 32,
+      "max_bits": 52,
+      "median_sec_at_max": 5.082830841995019
+    },
+    "rho": {
+      "log2_sec_intercept": -20.92576498406267,
+      "slope_log2_sec_per_bit": 0.26907488371964794,
+      "fit_from_bits": 56,
+      "max_bits": 96,
+      "median_sec_at_max": 35.29254174050584
+    },
+    "gnfs": {
+      "anchor_core_years_at_829": 2700,
+      "log2_core_sec_2048": 74.07181629877203,
+      "core_years_2048": 629121564986884.8
+    },
+    "rho_2048_log10_years": 152.0888165811324
+  },
+  "curve_points": {
+    "p": 433,
+    "a": 11,
+    "b": 236,
+    "order": 409,
+    "G": [
+      181,
+      393
+    ],
+    "walk": [
+      [
+        181,
+        393
+      ],
+      [
+        39,
+        262
+      ],
+      [
+        281,
+        149
+      ],
+      [
+        367,
+        286
+      ],
+      [
+        107,
+        328
+      ],
+      [
+        307,
+        257
+      ]
+    ]
+  },
+  "ecdlp": {
+    "bsgs": {
+      "slope_log2_sec_per_bit": 0.5952979045751073,
+      "log2_sec_intercept": -20.354640821975586,
+      "slope_log2_ops_per_bit": 0.5119805799874723,
+      "max_bits": 40,
+      "median_sec_at_max": 10.786627344001317,
+      "median_ops_at_max": 1267948.5,
+      "us_per_op": 5.7054117534932445
+    },
+    "rho": {
+      "slope_log2_sec_per_bit": 0.5696142270304526,
+      "log2_sec_intercept": -18.35930347456776,
+      "slope_log2_ops_per_bit": 0.5213681503607036,
+      "max_bits": 48,
+      "median_sec_at_max": 389.23181767750066,
+      "median_ops_at_max": 44703600.0,
+      "us_per_op": 8.226034407966452
+    },
+    "throughput": {
+      "single_core_ops_per_sec": 315742.7092071839,
+      "all_cpus": 16,
+      "all_cpus_ops_per_sec": 2602807.899180543,
+      "per_process_min": 111588.88304865573,
+      "per_process_max": 314185.11051802395,
+      "seconds_each": 20.0
+    }
+  },
+  "margin": {
+    "laptop_ops_per_sec": 2602807.899180543,
+    "years": {
+      "2^64": 224581.3247587965,
+      "2^80": 14718161699.392487,
+      "2^100": 1.5433111122102176e+16,
+      "2^112": 6.321402315613051e+19,
+      "2^128": 4.1427942215601693e+24,
+      "2^192": 7.642106475516323e+43
+    }
+  },
+  "lwe": [
+    {
+      "sigma": 0.5,
+      "error_rate": 0.0
+    },
+    {
+      "sigma": 1.0,
+      "error_rate": 0.0
+    },
+    {
+      "sigma": 2.0,
+      "error_rate": 0.0
+    },
+    {
+      "sigma": 4.0,
+      "error_rate": 0.0
+    },
+    {
+      "sigma": 8.0,
+      "error_rate": 0.0
+    },
+    {
+      "sigma": 12.0,
+      "error_rate": 0.0
+    },
+    {
+      "sigma": 16.0,
+      "error_rate": 0.0
+    },
+    {
+      "sigma": 24.0,
+      "error_rate": 0.0025
+    },
+    {
+      "sigma": 32.0,
+      "error_rate": 0.017
+    }
+  ]
+}
