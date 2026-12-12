@@ -9,7 +9,7 @@ title options, story beats, experiments, figures and facts to check).
 - Done: code (`toycrypto/`, `experiments/`, 9 tests passing), full experiment
   run, figures 3-6 in `figures/`, results in `RESULTS.md` and `RESULTS.json`,
   fact check in `FACTS.md`, hero prompts in `HERO.md`.
-- Git repo initialised; nothing committed yet (waiting for the author's OK).
+- Everything is committed (first commit 7d802eb, 2026-12-12).
 - Fact check changed the story: Anthropic and OpenAI confirmed on 5 Dec that
   they found weaknesses (not which algorithm); FT says RSA-2048 is unaffected,
   NYT says elliptic curves. SciAm has already covered Riemann-vs-RSA (24 Nov)
