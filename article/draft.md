@@ -22,7 +22,7 @@ Moments used: #1 (intro), #2 (Riemann/Miller-Rabin aside), #3 (BSGS memory limit
 
 ### Running textbook factoring and 48-bit elliptic-curve attacks in pure Python to measure the security margin on 256-bit keys
 
-![Editorial illustration of a round vault door covered in scattered symmetric brass dots like elliptic-curve points over a finite field, with a thin orange line hopping across six dots to the keyhole](../figures/hero.jpg)
+![Flat editorial illustration of a dense symmetric cloud of brass and ivory elliptic-curve points on a midnight-navy blueprint grid, with an orange arrowed path hopping across seven points into a flat brass pin-tumbler circle](../figures/hero.jpg)
 *Points on an elliptic curve over a finite field look like a symmetric cloud of dots. Walking forward along them is cheap; reversing the walk is the hard problem behind modern TLS and SSH keys.*
 
 Three headlines landed on top of each other between November 20 and December 5, 2026. First, Levent Alpöge at Anthropic, working with Claude, posted what he described as a formal proof in the Lean theorem prover of the Riemann Hypothesis and the Generalized Riemann Hypothesis for Dirichlet L-functions, machine-checked by independent checkers including the Lean Focused Research Organization (Lean FRO) and Andrew Sutherland at MIT (human peer review is still pending).
