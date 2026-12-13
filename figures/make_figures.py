@@ -195,13 +195,13 @@ def fig_margin(res):
     for yi, yr in zip(y, years):
         ax.text(max(np.log10(yr), 0) + 0.8, yi, human_years(yr), va="center", fontsize=10)
     ax.axvline(math.log10(AGE_UNIVERSE_YEARS), color=MUTED, lw=1)
-    ax.text(math.log10(AGE_UNIVERSE_YEARS) + 0.4, -0.55, "age of the universe",
+    ax.text(math.log10(AGE_UNIVERSE_YEARS) + 0.5, -0.58, "age of the universe",
             color=MUTED, fontsize=9, va="bottom")
     ax.set_yticks(y, [l for _, l in levels])
     ax.invert_yaxis()
     ax.set_xlabel(f"log10 years on this laptop, at {rate_all / 1e6:.1f} million operations per second")
     ax.grid(axis="y", visible=False)
-    ax.set_title("What a security level buys: the same attack at different sizes", loc="left", fontsize=12)
+    ax.set_title("What a security level buys: the same attack at different sizes", loc="left", fontsize=12, pad=18)
     fig.savefig(OUT / "fig6_security_margin.png")
     plt.close(fig)
     res["margin"] = dict(laptop_ops_per_sec=rate_all,

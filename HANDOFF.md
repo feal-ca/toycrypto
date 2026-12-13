@@ -25,13 +25,22 @@ purpose, not draft text. Don't paste anything into the portal.
 
 ## Next steps, in order
 
-1. Author writes the article from PLAN.md beats, RESULTS.md and FACTS.md.
-2. Open item: cite NIST SP 800-57 Part 1 for "RSA-2048 = 112-bit security"
-   (used as a label in figure 6).
-3. Optional: an inset or second panel for figure 3 if the measured points look
-   too squashed at the left; author's call once they see it in the draft.
-4. Generate the hero in Gemini from HERO.md (option A recommended).
-5. Light proofreading if the author asks. Don't draft prose.
+1. Review `article/draft.md` and `article/moments.md`, pick final title, and
+   adapt/rewrite on the TDS web portal from `article/tds-paste.html` (images
+   embedded, ready to paste).
+2. Optional: add an inset to `fig3_factoring.png` if desired.
+
+## Update 2026-12-13
+
+- Verified NIST SP 800-57 Part 1 citation for RSA-2048 = 112-bit security
+  (added to `FACTS.md`).
+- Generated hero image (`figures/hero.jpg`, Option A, no text) and fixed top
+  label overlap in `figures/fig6_security_margin.png`.
+- Wrote `article/moments.md`, `README.md`, full publishable base draft
+  `article/draft.md`, and paste-ready `article/tds-paste.html`.
+- Ran two independent pro-model reviews (Crypto & Math Skeptic + TDS Editor /
+  Cold Reader), applied all factual/math/editorial fixes, and published the
+  public repo at `https://github.com/feal-ca/toycrypto`.
 
 ## Timing
 

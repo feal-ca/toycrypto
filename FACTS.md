@@ -141,3 +141,9 @@ PLAN.md or HANDOFF.md had it wrong or out of date.
   facts above cover the same ground, so it may not be needed.
 - Compute-cost labels for the security-margin chart come from our own measured
   rate (see RESULTS.md), not external figures, so nothing to check there.
+
+## Checked 2026-12-13
+
+- NIST SP 800-57 Part 1 (*Recommendation for Key Management: Part 1 – General*):
+  confirms RSA-2048 provides 112 bits of classical security strength (RSA-1024 = 80 bits,
+  RSA-3072 = 128 bits). Used in Figure 6 and the security-margin table.
