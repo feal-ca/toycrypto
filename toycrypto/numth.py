@@ -7,7 +7,7 @@ _SMALL = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]
 
 
 def is_prime(n: int) -> bool:
-    """Miller-Rabin with the first 12 prime bases: deterministic for n < 3.3e24."""
+    """Miller-Rabin with the first 12 prime bases: deterministic for n < 3.18e23."""
     if n < 2:
         return False
     for q in _SMALL:
